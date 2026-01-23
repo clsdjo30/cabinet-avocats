@@ -1,5 +1,6 @@
 {
   "name": "vite-react-tailwind-starter",
+  "homepage": "https://cabinet-carpensier.candcom.com",
   "private": true,
   "version": "0.0.0",
   "scripts": {

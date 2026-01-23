@@ -12,7 +12,7 @@ export const testimonials: Testimonial[] = [
   {
     id: 'temoignage-2',
     content:
-      'David Sultan s’est rendu disponible chaque semaine pour suivre la structuration de notre holding familiale. Les conséquences fiscales ont enfin été expliquées clairement.',
+      'Maître Julien Carpensier s’est rendu disponible chaque semaine pour suivre la structuration de notre holding familiale. Les conséquences fiscales ont enfin été expliquées clairement.',
     author: 'Nicolas B.',
     role: 'Family officer, Maison Briand',
     rating: 5,

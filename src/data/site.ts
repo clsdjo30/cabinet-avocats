@@ -1,7 +1,7 @@
 import { SiteConfig } from '../types/cms'
 
 export const siteConfig: SiteConfig = {
-  name: 'Sultan Avocats',
+  name: 'Carpensier Avocats',
   baseline: 'Cabinet fiscal à Paris Madeleine',
   navigation: [
     { label: 'Accueil', href: '/' },
@@ -14,9 +14,9 @@ export const siteConfig: SiteConfig = {
     { platform: 'LinkedIn', href: 'https://www.linkedin.com/in/david-sultan-34082844/' },
   ],
   contact: {
-    address: '6, place de la Madeleine, 75008 Paris',
-    phone: '+33 1 86 90 96 67',
-    email: 'david.sultan@yqauzrb.cluster028.hosting.ovh.net',
+    address: "123 rue de l'Eixample, 75000 Paris",
+    phone: '+33 1 23 45 67 89',
+    email: 'contact@cabinet-ficti.tes',
     hours: 'Du lundi au vendredi, 9h00 — 19h30',
   },
   hero: {
@@ -24,7 +24,7 @@ export const siteConfig: SiteConfig = {
     title: 'Avocat fiscaliste à Paris',
     subtitle: 'Conseil et contentieux pour entreprises, investisseurs et particuliers.',
     description:
-      'Le cabinet Sultan Avocats défend vos intérêts fiscaux : contrôles, rectifications, structurations patrimoniales et opérations d’investissement.',
+      'Le cabinet Carpensier Avocats défend vos intérêts fiscaux : contrôles, rectifications, structurations patrimoniales et opérations d’investissement.',
     primaryAction: { label: 'Demander un rendez-vous', href: '/contact' },
     secondaryAction: { label: 'Voir les expertises', href: '/services' },
     stats: [
@@ -35,9 +35,9 @@ export const siteConfig: SiteConfig = {
     image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80',
   },
   about: {
-    title: 'Un cabinet fondé par David Sultan, dédié au droit fiscal et des sociétés',
+    title: 'Un cabinet fondé par Maître Julien Carpensier, dédié au droit fiscal et des sociétés',
     description:
-      'Diplômé de Paris-Dauphine et de la Sorbonne, David Sultan accompagne TPE/PME, dirigeants et investisseurs, du conseil à la défense en contentieux fiscal.',
+      'Diplômé de Paris-Dauphine et de la Sorbonne, Maître Julien Carpensier accompagne TPE/PME, dirigeants et investisseurs, du conseil à la défense en contentieux fiscal.',
     highlights: [
       {
         title: 'Communication continue',
